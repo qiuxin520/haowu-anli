@@ -1,11 +1,11 @@
 // 好物安利下载配置 —— 每次发新版只改这个文件
 window.APP_DOWNLOAD = {
-  version: '1.0.3',
-  date: '2026-11-28',
+  version: '1.0.4',
+  date: '2026-11-29',
   size: '62.7 MB',
-  apk: 'dist/haowuanli_1.0.3.apk',
-  sha256: 'd5fee9b341cb4c7c73832d0238109d13036b09abe67863f7bd664bfa48d5dccd',
-  changelog: '商品详情页秒开,点击卡片零等待直接看详情|搜索、首页、频道加载速度大幅提升|券链接后台自动补全,领券更流畅'
+  apk: 'dist/haowuanli_1.0.4.apk',
+  sha256: 'eb7f59820d4777a755db4929f71efe36ede229bfe77889dea190a2e912babf18',
+  changelog: '全APP所有商品秒进详情,点击零等待|更新时允许安装后自动继续,不再消失|修复捡漏清单/大额券栏目空白'
 };
 
 // iOS 巨魔版配置
