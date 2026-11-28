@@ -20,12 +20,12 @@ window.APP_DOWNLOAD_IOS = {
 
 // 鸿蒙版配置（HAP 231MB 超 GitHub Pages 单文件上限，托管在下载后台）
 window.APP_DOWNLOAD_HARMONY = {
-  version: '1.0.0',
-  date: '2026-11-27',
-  size: '307 MB',
-  hap: 'https://520596.xyz/api/app-release/download/1654',
-  sha256: '5685c76cd6ec6259323e5d392cfede825097436e6eeef41918dd93cfa1e7ea0e',
-  changelog: '1. 服务器迁移新节点,全面启用HTTPS加密,更快更安全\n2. iOS点QQ群改为直接浏览器打开\n3. 修复京东/拼多多功能图标和banner点击无反应'
+  version: '1.0.7',
+  date: '2026-11-29',
+  size: '353.6 MB',
+  hap: 'https://520596.xyz/api/app-release/download/1954',
+  sha256: 'db4ebac99b74d22591379b7b83a68e1fc78f486d287130af081336da7537c624',
+  changelog: '修复京东频道分类无数据与商品串类目，按类目关键词返回对应商品\n修复 Web/搜索热词与结果加载异常，列表更稳定\n9.9包邮、限时秒杀、全网热销榜按参考站还原\n详情页与店铺卡片信息优化，首页图标支持后台自定义'
 };
 
 (function () {
