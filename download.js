@@ -10,12 +10,12 @@ window.APP_DOWNLOAD = {
 
 // iOS 巨魔版配置
 window.APP_DOWNLOAD_IOS = {
-  version: '1.0.0',
-  date: '2026-11-27',
-  size: '25.0 MB',
-  ipa: 'dist/haowuanli_1.0.0_trollstore.ipa',
-  sha256: '2f6ec648ec959e4b482d0ba8ab55edb92fa0ff7899c672ea345f04c3a5856ec4',
-  changelog: '1. 服务器迁移新节点,全面启用HTTPS加密,更快更安全\n2. iOS点QQ群改为直接浏览器打开\n3. 修复京东/拼多多功能图标和banner点击无反应'
+  version: '1.0.7',
+  date: '2026-11-29',
+  size: '25.7 MB',
+  ipa: 'dist/haowuanli_1.0.7_trollstore.ipa',
+  sha256: 'e34f976e7744a5abf6a7fca7287e8c52c894dd7ca26a6a5aa331b19a7a81a287',
+  changelog: '修复京东频道分类无数据与商品串类目，按类目关键词返回对应商品\n修复 Web/搜索热词与结果加载异常，列表更稳定\n9.9包邮、限时秒杀、全网热销榜按参考站还原\n详情页与店铺卡片信息优化，首页图标支持后台自定义'
 };
 
 // 鸿蒙版配置（HAP 231MB 超 GitHub Pages 单文件上限，托管在下载后台）
