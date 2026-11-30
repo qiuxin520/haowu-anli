@@ -1,11 +1,11 @@
 // 好物安利下载配置 —— 每次发新版只改这个文件
 window.APP_DOWNLOAD = {
-  version: '1.0.9',
-  date: '2026-11-29',
-  size: '63.4 MB',
-  apk: 'dist/haowuanli_1.0.9.apk',
-  sha256: '997926a3ae0d0101657251a08927e4b560e23adbce47cfe51b253b3ec193330c',
-  changelog: '1. 拼多多banner点击跳转独立活动页|2. 修复活动页标题栏与banner翻页|3. 修复京东精选及全部分类无数据|4. 修复羊毛线报、首页大家都在领转圈'
+  version: '1.0.10',
+  date: '2026-11-30',
+  size: '63.5 MB',
+  apk: 'dist/haowuanli_1.0.10.apk',
+  sha256: 'ca4101780cb4bf4caaaf2db839164d3c9fdfffeb6ae1c41646a7c070e00e94c5',
+  changelog: '商品到手价与官网比价取更低|同款多券自动保留最大券，价格更稳定|线报价格智能匹配更精准|浅色背景适配深色文字|AI快捷提问定时轮换'
 };
 
 // iOS 巨魔版配置
