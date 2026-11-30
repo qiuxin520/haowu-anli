@@ -20,12 +20,12 @@ window.APP_DOWNLOAD_IOS = {
 
 // 鸿蒙版配置（HAP 231MB 超 GitHub Pages 单文件上限，托管在下载后台）
 window.APP_DOWNLOAD_HARMONY = {
-  version: '1.0.7',
-  date: '2026-11-29',
-  size: '353.6 MB',
-  hap: 'https://520596.xyz/api/app-release/download/1954',
-  sha256: 'db4ebac99b74d22591379b7b83a68e1fc78f486d287130af081336da7537c624',
-  changelog: '修复京东频道分类无数据与商品串类目，按类目关键词返回对应商品\n修复 Web/搜索热词与结果加载异常，列表更稳定\n9.9包邮、限时秒杀、全网热销榜按参考站还原\n详情页与店铺卡片信息优化，首页图标支持后台自定义'
+  version: '1.0.10',
+  date: '2026-11-30',
+  size: '369.5 MB',
+  hap: 'https://520596.xyz/api/app-release/download/2054',
+  sha256: '9096e05d20cbbd29e46fb9b09d2e9be5eeb3180f7e06fd71f2da728e2868b55b',
+  changelog: '商品到手价与官网比价取更低，价格显示更准确\n同款商品多券自动保留最大券，避免价格忽高忽低\n线报价格智能匹配，数字跟计量单位不再误判为到手价\n浅色背景自动适配深色文字，新增浅灰白主题色\nAI助手快捷提问定时轮换，修复已知问题'
 };
 
 (function () {
