@@ -10,12 +10,12 @@ window.APP_DOWNLOAD = {
 
 // iOS 巨魔版配置
 window.APP_DOWNLOAD_IOS = {
-  version: '1.0.7',
-  date: '2026-11-29',
-  size: '25.7 MB',
-  ipa: 'dist/haowuanli_1.0.7_trollstore.ipa',
-  sha256: 'e34f976e7744a5abf6a7fca7287e8c52c894dd7ca26a6a5aa331b19a7a81a287',
-  changelog: '修复京东频道分类无数据与商品串类目，按类目关键词返回对应商品\n修复 Web/搜索热词与结果加载异常，列表更稳定\n9.9包邮、限时秒杀、全网热销榜按参考站还原\n详情页与店铺卡片信息优化，首页图标支持后台自定义'
+  version: '1.0.10',
+  date: '2026-11-30',
+  size: '25.8 MB',
+  ipa: 'dist/haowuanli_1.0.10_trollstore.ipa',
+  sha256: '69cba764a920578542e20325110add3bff56b2a8c6292354e93e5960a423108a',
+  changelog: '商品到手价与官网比价取更低，价格显示更准确\n同款商品多券自动保留最大券，避免价格忽高忽低\n线报价格智能匹配，数字跟计量单位不再误判为到手价\n浅色背景自动适配深色文字，新增浅灰白主题色\nAI助手快捷提问定时轮换，修复已知问题'
 };
 
 // 鸿蒙版配置（HAP 231MB 超 GitHub Pages 单文件上限，托管在下载后台）
