@@ -20,12 +20,12 @@ window.APP_DOWNLOAD_IOS = {
 
 // 鸿蒙版配置（HAP 231MB 超 GitHub Pages 单文件上限，托管在下载后台）
 window.APP_DOWNLOAD_HARMONY = {
-  version: '1.0.11',
-  date: '2026-11-30',
-  size: '401.3 MB',
-  hap: 'https://520596.xyz/api/app-release/download/2105',
-  sha256: '4482f7543d73f6cbcec10d312772bf4b1ce224e9464f9164809b33b24b2c3d1a',
-  changelog: '复制文案改用官方推广短链，打开更顺畅\n修复活动链接误判失效导致无法打开的问题\n优化同款线报匹配，避免不同商品串线报\n加固搜索联想词，修复已知问题'
+  version: '1.0.12',
+  date: '2026-12-01',
+  size: '498.6 MB',
+  hap: 'https://520596.xyz/api/app-release/download/2155',
+  sha256: 'c15f91571af283036485cf5aacc8240bc01121b24c97d85dd4825f69767d8842',
+  changelog: '分类页全新改版，分类图标改用商品实拍图\n精选单品与好货专场加载提速，打开更快\n首页热销榜、秒杀等模块加入本地缓存，冷启动秒显\n优化深色模式显示，修复偶发网络错误'
 };
 
 (function () {
