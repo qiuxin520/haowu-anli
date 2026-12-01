@@ -1,21 +1,21 @@
 // 好物安利下载配置 —— 每次发新版只改这个文件
 window.APP_DOWNLOAD = {
-  version: '1.0.11',
-  date: '2026-11-30',
+  version: '1.0.12',
+  date: '2026-12-01',
   size: '63.9 MB',
-  apk: 'dist/haowuanli_1.0.11.apk',
-  sha256: 'dd387cc3de726a4134f69b80409d0983f3094727c936e66e5a44622bde4ef458',
-  changelog: '复制文案改用官方推广短链，打开更顺畅|修复活动链接误判失效导致无法打开的问题|优化同款线报匹配，避免不同商品串线报|加固搜索联想词，修复已知问题'
+  apk: 'dist/haowuanli_1.0.12.apk',
+  sha256: 'b5ca1affb6478e95a9a3d90aceb40eaf84b29b6c9d8216c40ab5253c327e0235',
+  changelog: '分类页全新改版，分类图标改用商品实拍图|精选单品与好货专场加载提速，打开更快|首页热销榜、秒杀等模块加入本地缓存，冷启动秒显|优化深色模式显示，修复偶发网络错误'
 };
 
 // iOS 巨魔版配置
 window.APP_DOWNLOAD_IOS = {
-  version: '1.0.11',
-  date: '2026-11-30',
+  version: '1.0.12',
+  date: '2026-12-01',
   size: '25.8 MB',
-  ipa: 'dist/haowuanli_1.0.11_trollstore.ipa',
-  sha256: '0cd33fc318ee3b53324567da2e2821cc9ada184107db63dba3b862e3e3571400',
-  changelog: '复制文案改用官方推广短链，打开更顺畅\n修复活动链接误判失效导致无法打开的问题\n优化同款线报匹配，避免不同商品串线报\n加固搜索联想词，修复已知问题'
+  ipa: 'dist/haowuanli_1.0.12_trollstore.ipa',
+  sha256: '33d98399553793b7a16303451c426f91f1f037d79842f7ef14f9c6eb2283db05',
+  changelog: '分类页全新改版，分类图标改用商品实拍图\n精选单品与好货专场加载提速，打开更快\n首页热销榜、秒杀等模块加入本地缓存，冷启动秒显\n优化深色模式显示，修复偶发网络错误'
 };
 
 // 鸿蒙版配置（HAP 231MB 超 GitHub Pages 单文件上限，托管在下载后台）
