@@ -1,11 +1,11 @@
 // 好物安利下载配置 —— 每次发新版只改这个文件
 window.APP_DOWNLOAD = {
-  version: '1.0.13',
-  date: '2026-12-02',
-  size: '70.9 MB',
-  apk: 'https://520596.xyz/api/app-release/download/2203',
-  sha256: 'e7423c0082b20c06a9f929a3b6ce1fd29d3729768222ac1a39f138d15fa67d4e',
-  changelog: '分类页加入本地缓存，冷启动秒开不再等待|分类页加载期间新增骨架占位，切换更顺滑|修复分类数据网络波动时的显示问题'
+  version: '1.0.14',
+  date: '2026-12-03',
+  size: '70.5 MB',
+  apk: 'dist/haowuanli_1.0.14.apk',
+  sha256: '41a9d8e4a020771b8d61fd73f987afa766dc48a75034f4b838bbf6c0835316ab',
+  changelog: '修复首页大家都在领商品加载失败的问题|优化商品数据解析，提升列表加载稳定性'
 };
 
 // iOS 巨魔版配置
