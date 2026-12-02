@@ -4,7 +4,7 @@ window.APP_DOWNLOAD = {
   date: '2026-12-02',
   size: '70.9 MB',
   apk: 'https://520596.xyz/api/app-release/download/2203',
-  sha256: 'b5d4074fe904fc8c45a6084171bf14c479f046edb607c880fc645ffaf3080118',
+  sha256: 'e7423c0082b20c06a9f929a3b6ce1fd29d3729768222ac1a39f138d15fa67d4e',
   changelog: '分类页加入本地缓存，冷启动秒开不再等待|分类页加载期间新增骨架占位，切换更顺滑|修复分类数据网络波动时的显示问题'
 };
 
