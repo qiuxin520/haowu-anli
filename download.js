@@ -24,8 +24,8 @@ window.APP_DOWNLOAD_HARMONY = {
   date: '2026-12-02',
   size: '32.6 MB',
   hap: 'https://520596.xyz/api/app-release/download/2204',
-  sha256: 'ed16d8b433062d3d49ee6526ee6ed7fc60e1fd1adb67883e448e2ce670049bfc',
-  changelog: '分类页全新改版，分类图标改用商品实拍图\n精选单品与好货专场加载提速，打开更快\n首页热销榜、秒杀等模块加入本地缓存，冷启动秒显\n优化深色模式显示，修复偶发网络错误'
+  sha256: '2c38496d848f01391f53e66857221d1d9aafd0b399713f9cd2e1da144f17774c',
+  changelog: '分类页加入本地缓存，冷启动秒开不再等待\n分类页加载期间新增骨架占位，切换更顺滑\n修复分类数据网络波动时的显示问题'
 };
 
 (function () {
