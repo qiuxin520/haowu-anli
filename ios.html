@@ -302,7 +302,13 @@
       box.innerHTML = '';
       try {
         new QRCode(box, {
-          text: window.location.href,
+          // 固定指向线上正式站点:本地预览时 location.href 是 127.0.0.1,不能用于二维码
+          text: (function () {
+            var base = 'https://qiuxin520.github.io/haowu-anli/';
+            var f = (window.location.pathname.split('/').pop() || '').toLowerCase();
+            if (!/\.html$/.test(f)) f = 'index.html';
+            return base + f;
+          })(),
           width: 108, height: 108,
           colorDark: '#1f2329', colorLight: '#ffffff',
           correctLevel: QRCode.CorrectLevel.M
