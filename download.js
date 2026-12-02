@@ -10,12 +10,12 @@ window.APP_DOWNLOAD = {
 
 // iOS 巨魔版配置
 window.APP_DOWNLOAD_IOS = {
-  version: '1.0.12',
-  date: '2026-12-01',
-  size: '25.8 MB',
-  ipa: 'dist/haowuanli_1.0.12_trollstore.ipa',
-  sha256: '33d98399553793b7a16303451c426f91f1f037d79842f7ef14f9c6eb2283db05',
-  changelog: '分类页全新改版，分类图标改用商品实拍图\n精选单品与好货专场加载提速，打开更快\n首页热销榜、秒杀等模块加入本地缓存，冷启动秒显\n优化深色模式显示，修复偶发网络错误'
+  version: '1.0.13',
+  date: '2026-12-02',
+  size: '32.4 MB',
+  ipa: 'https://520596.xyz/api/app-release/download/2205',
+  sha256: 'fecf7fd3c0e222df9b49be874a1f2c1e3914f087eef1cd5428a7689a6fc46d86',
+  changelog: '分类页加入本地缓存，冷启动秒开不再等待\n分类页加载期间新增骨架占位，切换更顺滑\n修复分类数据网络波动时的显示问题'
 };
 
 // 鸿蒙版配置（HAP 231MB 超 GitHub Pages 单文件上限，托管在下载后台）
