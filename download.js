@@ -20,12 +20,12 @@ window.APP_DOWNLOAD_IOS = {
 
 // 鸿蒙版配置（HAP 231MB 超 GitHub Pages 单文件上限，托管在下载后台）
 window.APP_DOWNLOAD_HARMONY = {
-  version: '1.0.13',
-  date: '2026-12-02',
-  size: '32.6 MB',
-  hap: 'https://520596.xyz/api/app-release/download/2204',
-  sha256: '2c38496d848f01391f53e66857221d1d9aafd0b399713f9cd2e1da144f17774c',
-  changelog: '分类页加入本地缓存，冷启动秒开不再等待\n分类页加载期间新增骨架占位，切换更顺滑\n修复分类数据网络波动时的显示问题'
+  version: '1.0.17',
+  date: '2026-12-04',
+  size: '49.5 MB',
+  hap: 'https://520596.xyz/api/app-release/download/2353',
+  sha256: 'a2f6c5700e8f788732c00d50527883ee8383b831fc517ca0612e062006970b54',
+  changelog: '安装包瘦身约10MB，首屏加载更快\n修复下拉刷新等待过久，断网底部导航一致\n修复小箭头显示异常，详情页与搜索更稳定'
 };
 
 (function () {
