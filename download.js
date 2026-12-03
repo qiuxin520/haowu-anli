@@ -10,12 +10,12 @@ window.APP_DOWNLOAD = {
 
 // iOS 巨魔版配置
 window.APP_DOWNLOAD_IOS = {
-  version: '1.0.13',
-  date: '2026-12-02',
-  size: '32.4 MB',
-  ipa: 'https://520596.xyz/api/app-release/download/2205',
-  sha256: 'fecf7fd3c0e222df9b49be874a1f2c1e3914f087eef1cd5428a7689a6fc46d86',
-  changelog: '分类页加入本地缓存，冷启动秒开不再等待\n分类页加载期间新增骨架占位，切换更顺滑\n修复分类数据网络波动时的显示问题'
+  version: '1.0.17',
+  date: '2026-12-04',
+  size: '30.9 MB',
+  ipa: 'https://520596.xyz/api/app-release/download/2404',
+  sha256: '24de0d26e09c121a9f9e99793031d671ba290aae52d2f6144caaca94bed271e3',
+  changelog: '优化页面显示：修复断网底部导航不一致、本地生活空白、专题商品重复|提升加载速度：分类页缓存加速、下拉刷新优化、列表空数据不再久等|优化包体积与图片缓存，后台新增服务器监控'
 };
 
 // 鸿蒙版配置（HAP 231MB 超 GitHub Pages 单文件上限，托管在下载后台）
