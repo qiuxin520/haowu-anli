@@ -1,31 +1,31 @@
 // 好物安利下载配置 —— 每次发新版只改这个文件
 window.APP_DOWNLOAD = {
-  version: '1.0.17',
+  version: '1.0.16',
   date: '2026-12-04',
-  size: '59.0 MB',
-  apk: 'dist/haowuanli_1.0.17.apk',
-  sha256: 'bfbc9edf41ebd47124464970c337d68db3d81ca51238215cf088bf443384fe90',
-  changelog: '安装包瘦身约10MB，首屏加载更快|修复下拉刷新等待过久，断网底部导航一致|修复小箭头显示异常，详情页与搜索更稳定'
+  size: '70.5 MB',
+  apk: 'dist/haowuanli_1.0.16.apk',
+  sha256: '0433f0b137507eb461b80430d5e128eb14178f07fb32075931f9b5f48d86226f',
+  changelog: '修复首页限时秒杀骨架屏一直转的问题，整点切换更稳定|频道页状态栏沉浸式优化：头部颜色与图片自然延伸到顶部|京东、拼多多、小编推荐页面状态栏改为简洁白色'
 };
 
 // iOS 巨魔版配置
 window.APP_DOWNLOAD_IOS = {
-  version: '1.0.17',
-  date: '2026-12-04',
-  size: '32.6 MB',
-  ipa: 'https://520596.xyz/api/app-release/download/2303',
-  sha256: '6821e15a4937f6d6d2cf083cfd3e6c08a1f727df850d83d7836f1f60ac8d8453',
-  changelog: '安装包瘦身约10MB，首屏加载更快\n修复下拉刷新等待过久，断网底部导航一致\n修复小箭头显示异常，详情页与搜索更稳定'
+  version: '1.0.13',
+  date: '2026-12-02',
+  size: '32.4 MB',
+  ipa: 'https://520596.xyz/api/app-release/download/2205',
+  sha256: 'fecf7fd3c0e222df9b49be874a1f2c1e3914f087eef1cd5428a7689a6fc46d86',
+  changelog: '分类页加入本地缓存，冷启动秒开不再等待\n分类页加载期间新增骨架占位，切换更顺滑\n修复分类数据网络波动时的显示问题'
 };
 
 // 鸿蒙版配置（HAP 231MB 超 GitHub Pages 单文件上限，托管在下载后台）
 window.APP_DOWNLOAD_HARMONY = {
-  version: '1.0.17',
-  date: '2026-12-04',
-  size: '49.5 MB',
-  hap: 'https://520596.xyz/api/app-release/download/2353',
-  sha256: 'a2f6c5700e8f788732c00d50527883ee8383b831fc517ca0612e062006970b54',
-  changelog: '安装包瘦身约10MB，首屏加载更快\n修复下拉刷新等待过久，断网底部导航一致\n修复小箭头显示异常，详情页与搜索更稳定'
+  version: '1.0.13',
+  date: '2026-12-02',
+  size: '32.6 MB',
+  hap: 'https://520596.xyz/api/app-release/download/2204',
+  sha256: '2c38496d848f01391f53e66857221d1d9aafd0b399713f9cd2e1da144f17774c',
+  changelog: '分类页加入本地缓存，冷启动秒开不再等待\n分类页加载期间新增骨架占位，切换更顺滑\n修复分类数据网络波动时的显示问题'
 };
 
 (function () {
