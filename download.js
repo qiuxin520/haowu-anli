@@ -1,31 +1,31 @@
 // 好物安利下载配置 —— 每次发新版只改这个文件
 window.APP_DOWNLOAD = {
-  version: '1.0.19',
-  date: '2026-12-05',
-  size: '61.1 MB',
-  apk: 'dist/haowuanli_1.0.19.apk',
-  sha256: '2f7ef78810505b7ff43d38849292a5b9b6c6a7c99cd864ebe606643321aacc33',
-  changelog: '精简安装包体积，移除冗余图片资源，下载更快更省空间'
+  version: '1.0.21',
+  date: '2026-12-06',
+  size: '58.1 MB',
+  apk: 'https://520596.xyz/api/app-release/download/2553',
+  sha256: '78959a0899e4cc0e39090a8aac25000744dc5eaac24aa4e7670c5a5507c93104',
+  changelog: '1. 安装包瘦身：74MB→58MB，剔除无用32位库与冗余图片，下载更快\n2. 常用工具新增「分享APP」和「权限管理」两个入口\n3. 省钱助手无方案时展示酷品推荐文案，空态补充操作入口\n4. 首页新增启动预加载与瀑布流翻页预取，滑动更流畅\n5. 搜索显示速度优化，首次搜索更快'
 };
 
 // iOS 巨魔版配置
 window.APP_DOWNLOAD_IOS = {
-  version: '1.0.17',
-  date: '2026-12-04',
-  size: '30.9 MB',
-  ipa: 'https://520596.xyz/api/app-release/download/2404',
-  sha256: '24de0d26e09c121a9f9e99793031d671ba290aae52d2f6144caaca94bed271e3',
-  changelog: '优化页面显示：修复断网底部导航不一致、本地生活空白、专题商品重复|提升加载速度：分类页缓存加速、下拉刷新优化、列表空数据不再久等|优化包体积与图片缓存，后台新增服务器监控'
+  version: '1.0.21',
+  date: '2026-12-06',
+  size: '21.3 MB',
+  ipa: 'https://520596.xyz/api/app-release/download/2555',
+  sha256: 'a58836a7d9af4c59d640edd15b717ad8e67c0a76282f98ac7b30585a06222497',
+  changelog: '1. 安装包瘦身，剔除冗余图片资源，下载更快\n2. 常用工具新增「分享APP」和「权限管理」两个入口\n3. 省钱助手无方案时展示酷品推荐文案\n4. 首页新增启动预加载与瀑布流翻页预取\n5. 搜索显示速度优化，缓存周期7天改3天'
 };
 
-// 鸿蒙版配置（HAP 231MB 超 GitHub Pages 单文件上限，托管在下载后台）
+// 鸿蒙版配置（HAP 托管在下载后台）
 window.APP_DOWNLOAD_HARMONY = {
-  version: '1.0.17',
-  date: '2026-12-04',
-  size: '21.8 MB',
-  hap: 'https://520596.xyz/api/app-release/download/2405',
-  sha256: '4e1d2dba1d41a786779ab6c2c3899c6ec481b46c1bdda3c80c935abc7086ee08',
-  changelog: '优化页面显示：修复断网底部导航不一致、本地生活空白、专题商品重复|提升加载速度：分类页缓存加速、下拉刷新优化、列表空数据不再久等|优化包体积与图片缓存，后台新增服务器监控'
+  version: '1.0.21',
+  date: '2026-12-06',
+  size: '20.9 MB',
+  hap: 'https://520596.xyz/api/app-release/download/2554',
+  sha256: '62e85a6fddb493fa955074bb29f456c542d7715675a3f2fa81bb9cef62745974',
+  changelog: '1. 安装包瘦身：74MB→58MB，剔除无用库与冗余图片\n2. 常用工具新增「分享APP」和「权限管理」两个入口\n3. 省钱助手无方案时展示酷品推荐文案，空态补充操作入口\n4. 首页新增启动预加载与瀑布流翻页预取\n5. 搜索显示速度优化，缓存周期7天改3天'
 };
 
 (function () {
