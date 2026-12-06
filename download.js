@@ -14,7 +14,7 @@ window.APP_DOWNLOAD_IOS = {
   date: '2026-12-06',
   size: '21.3 MB',
   ipa: 'https://520596.xyz/api/app-release/download/2555',
-  sha256: 'a58836a7d9af4c59d640edd15b717ad8e67c0a76282f98ac7b30585a06222497',
+  sha256: 'e8e28fd42c913efb9d2505c9170adfc7359ccb487b12cec2de7da251eed11775',
   changelog: '1. 安装包瘦身，剔除冗余图片资源，下载更快\n2. 常用工具新增「分享APP」和「权限管理」两个入口\n3. 省钱助手无方案时展示酷品推荐文案\n4. 首页新增启动预加载与瀑布流翻页预取\n5. 搜索显示速度优化，缓存周期7天改3天'
 };
 
