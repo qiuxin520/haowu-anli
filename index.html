@@ -295,7 +295,8 @@
         var cfg = window.APP_DOWNLOAD;
         var sameVer = cfg.version === d.latestVersion;
         cfg.version = d.latestVersion;
-        cfg.apk = d.downloadUrl;
+        // 同版本用 GitHub Pages 高速通道(dist/),仅当静态版本落后、dist 尚无新版包时才用后台链接兜底
+        if (!sameVer) cfg.apk = d.downloadUrl;
         if (d.packageSize) cfg.size = (d.packageSize / 1048576).toFixed(1) + ' MB';
         if (d.changelog) cfg.changelog = d.changelog;
         if (d.publishTime) cfg.date = String(d.publishTime).slice(0, 10);

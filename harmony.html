@@ -283,8 +283,10 @@
       .then(function (j) {
         var d = j && j.data, cfg = window.APP_DOWNLOAD_HARMONY;
         if (!d || !d.latestVersion || !d.downloadUrl || !cfg) return;
+        var sameVer = cfg.version === d.latestVersion;
         cfg.version = d.latestVersion;
-        cfg.hap = d.downloadUrl;
+        // 同版本用 GitHub Pages 高速通道(dist/),仅当静态版本落后、dist 尚无新版包时才用后台链接兜底
+        if (!sameVer) cfg.hap = d.downloadUrl;
         if (d.packageSize) cfg.size = Math.round(d.packageSize / 1048576) + ' MB';
         if (d.changelog) cfg.changelog = d.changelog;
         if (d.publishTime) cfg.date = String(d.publishTime).slice(0, 10);

@@ -3,7 +3,7 @@ window.APP_DOWNLOAD = {
   version: '1.0.21',
   date: '2026-12-06',
   size: '58.1 MB',
-  apk: 'https://520596.xyz/api/app-release/download/2553',
+  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.21.apk',
   sha256: '78959a0899e4cc0e39090a8aac25000744dc5eaac24aa4e7670c5a5507c93104',
   changelog: '1. 安装包瘦身：74MB→58MB，剔除无用32位库与冗余图片，下载更快\n2. 常用工具新增「分享APP」和「权限管理」两个入口\n3. 省钱助手无方案时展示酷品推荐文案，空态补充操作入口\n4. 首页新增启动预加载与瀑布流翻页预取，滑动更流畅\n5. 搜索显示速度优化，首次搜索更快'
 };
@@ -13,7 +13,7 @@ window.APP_DOWNLOAD_IOS = {
   version: '1.0.21',
   date: '2026-12-06',
   size: '21.3 MB',
-  ipa: 'https://520596.xyz/api/app-release/download/2555',
+  ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.21_trollstore.ipa',
   sha256: 'e8e28fd42c913efb9d2505c9170adfc7359ccb487b12cec2de7da251eed11775',
   changelog: '1. 安装包瘦身，剔除冗余图片资源，下载更快\n2. 常用工具新增「分享APP」和「权限管理」两个入口\n3. 省钱助手无方案时展示酷品推荐文案\n4. 首页新增启动预加载与瀑布流翻页预取\n5. 搜索显示速度优化，缓存周期7天改3天\n6. 修复 iOS 状态栏白底白字看不清的问题'
 };
@@ -23,7 +23,7 @@ window.APP_DOWNLOAD_HARMONY = {
   version: '1.0.21',
   date: '2026-12-06',
   size: '20.9 MB',
-  hap: 'https://520596.xyz/api/app-release/download/2554',
+  hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.21_harmony.hap',
   sha256: '62e85a6fddb493fa955074bb29f456c542d7715675a3f2fa81bb9cef62745974',
   changelog: '1. 安装包瘦身：74MB→58MB，剔除无用库与冗余图片\n2. 常用工具新增「分享APP」和「权限管理」两个入口\n3. 省钱助手无方案时展示酷品推荐文案，空态补充操作入口\n4. 首页新增启动预加载与瀑布流翻页预取\n5. 搜索显示速度优化，缓存周期7天改3天'
 };
