@@ -10,11 +10,11 @@ window.APP_DOWNLOAD = {
 
 // iOS 巨魔版配置
 window.APP_DOWNLOAD_IOS = {
-  version: '1.0.21',
+  version: '1.0.22',
   date: '2026-12-06',
   size: '21.3 MB',
-  ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.21_trollstore.ipa',
-  sha256: 'e8e28fd42c913efb9d2505c9170adfc7359ccb487b12cec2de7da251eed11775',
+  ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.22_trollstore.ipa',
+  sha256: 'cd08041b1b6f9478d2ef7131a80b0a5a8a3b9ff2b7b955e8c3a3c6d2b8f7d422',
   changelog: '1. 安装包瘦身，剔除冗余图片资源，下载更快\n2. 常用工具新增「分享APP」和「权限管理」两个入口\n3. 省钱助手无方案时展示酷品推荐文案\n4. 首页新增启动预加载与瀑布流翻页预取\n5. 搜索显示速度优化，缓存周期7天改3天\n6. 修复 iOS 状态栏白底白字看不清的问题'
 };
 
