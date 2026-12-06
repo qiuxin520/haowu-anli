@@ -20,11 +20,11 @@ window.APP_DOWNLOAD_IOS = {
 
 // 鸿蒙版配置（HAP 托管在下载后台）
 window.APP_DOWNLOAD_HARMONY = {
-  version: '1.0.21',
+  version: '1.0.22',
   date: '2026-12-06',
   size: '20.9 MB',
-  hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.21_harmony.hap',
-  sha256: '62e85a6fddb493fa955074bb29f456c542d7715675a3f2fa81bb9cef62745974',
+  hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.22_harmony.hap',
+  sha256: 'ad569d50ab50007b715ee0cd62e4c998080fa46d8881122c6bf8672d3d902cd3',
   changelog: '1. 安装包瘦身：74MB→58MB，剔除无用库与冗余图片\n2. 常用工具新增「分享APP」和「权限管理」两个入口\n3. 省钱助手无方案时展示酷品推荐文案，空态补充操作入口\n4. 首页新增启动预加载与瀑布流翻页预取\n5. 搜索显示速度优化，缓存周期7天改3天'
 };
 
