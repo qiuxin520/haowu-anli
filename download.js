@@ -1,10 +1,10 @@
 // 好物安利下载配置 —— 每次发新版只改这个文件
 window.APP_DOWNLOAD = {
-  version: '1.0.21',
+  version: '1.0.22',
   date: '2026-12-06',
   size: '58.1 MB',
-  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.21.apk',
-  sha256: '78959a0899e4cc0e39090a8aac25000744dc5eaac24aa4e7670c5a5507c93104',
+  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.22.apk',
+  sha256: 'b7be8b33cb906ce2d84ba0a87793a21f7fcb1ac83d81fd2115483cbb34a0a250',
   changelog: '1. 安装包瘦身：74MB→58MB，剔除无用32位库与冗余图片，下载更快\n2. 常用工具新增「分享APP」和「权限管理」两个入口\n3. 省钱助手无方案时展示酷品推荐文案，空态补充操作入口\n4. 首页新增启动预加载与瀑布流翻页预取，滑动更流畅\n5. 搜索显示速度优化，首次搜索更快'
 };
 
