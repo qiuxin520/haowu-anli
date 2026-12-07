@@ -3,7 +3,7 @@ window.APP_DOWNLOAD = {
   version: '1.0.23',
   date: '2026-12-07',
   size: '58.1 MB',
-  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.23.apk',
+  apk: 'https://github.com/qiuxin520/haowu-anli/releases/download/v1.0.23/haowuanli_1.0.23.apk',
   sha256: 'bd60a93040e0d868c3c16233f8bd4436c71a7dc703b9a4bed82acabd26c8cc2f',
   changelog: '1. 安装包瘦身：74MB→58MB，剔除无用32位库与冗余图片，下载更快\n2. 常用工具新增「分享APP」和「权限管理」两个入口\n3. 省钱助手无方案时展示酷品推荐文案，空态补充操作入口\n4. 首页新增启动预加载与瀑布流翻页预取，滑动更流畅\n5. 搜索显示速度优化，首次搜索更快'
 };
