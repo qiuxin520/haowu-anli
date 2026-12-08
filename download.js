@@ -3,7 +3,7 @@ window.APP_DOWNLOAD = {
   version: '1.0.24',
   date: '2026-12-09',
   size: '58.1 MB',
-  apk: 'https://github.com/qiuxin520/haowu-anli/releases/download/v1.0.24/haowuanli_1.0.24.apk',
+  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.24.apk',
   sha256: 'a7eeee093a78fac31be44e870029de0b3eae4ca0d26ce9fc1036010dad1ef480',
   changelog: '1. 新增 QQ 群链接识别：复制群链接弹群卡片，一键唤起 QQ 加群
 2. 修复 iOS 淘宝券链跳浏览器问题，可直接唤起淘宝 App
