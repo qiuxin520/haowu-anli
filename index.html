@@ -83,6 +83,17 @@
   table.kv td:first-child{color:var(--muted);width:9em}
   .install-steps{margin:26px 0 0;padding-left:1.2em;color:var(--muted);font-size:14.5px}
   .install-steps li{margin:6px 0}
+  .install-help{margin-top:22px;background:#fffaf6;border:1px solid #ffe0cd;border-radius:14px;padding:2px 18px}
+  .install-help>summary{font-weight:700;cursor:pointer;font-size:15px;padding:14px 0;color:#9a3412}
+  .install-help>summary::marker{color:var(--brand)}
+  .install-help p{margin:10px 0;color:var(--muted);font-size:14px}
+  .install-help p b{color:var(--ink)}
+  .install-help .tip{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0;font-size:14px;color:var(--muted)}
+  .install-help .tip b{color:var(--brand-dark)}
+  .rom-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:12px}
+  .rom{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
+  .rom h4{margin:0 0 6px;font-size:14.5px;color:var(--brand-dark)}
+  .rom p{margin:0;font-size:13.5px;color:var(--muted)}
   .changelog-box{margin-top:22px;background:#fff8f4;border:1px solid #ffe0cd;border-radius:12px;padding:16px 20px;font-size:14.5px;white-space:pre-line}
   .fallback{color:#b45309;font-size:14px;margin-top:10px;display:none}
 
@@ -214,10 +225,22 @@
         </table>
         <ol class="install-steps">
           <li>点「下载 APK」把安装包保存到手机。</li>
-          <li>在文件管理器中打开安装；提示「未知来源」时允许该来源安装。</li>
+          <li>在文件管理器中打开安装；看到「涉及敏感权限 / 开发者身份未验证」不要慌，点绿色的「继续安装」即可。</li>
           <li>打开好物安利，逛一逛首页，或复制淘口令试试自动识别。</li>
         </ol>
-                <!-- 扫码在手机打开本下载页 -->
+        <details class="install-help" open>
+          <summary>点「继续安装」没反应？提示风险 / 开发者身份未验证？点这里看分机型步骤</summary>
+          <p><b>先别点取消：</b>这是手机厂商的安全扫描提示，不是安装失败。「开发者身份未验证」是因为 App 没在应用市场上架、用我们自己的证书签名从官网下载安装，属于侧载正常现象，不影响功能和佣金跳转。</p>
+          <div class="tip"><b>只有 1 项敏感权限：</b>「安装未知应用」，用于 App 内自动更新升级；不会读取短信、通讯录、定位、相机或已安装应用列表。</div>
+          <div class="rom-list">
+            <div class="rom"><h4>OPPO / 一加 / realme</h4><p>设置 → 密码与安全 → 系统安全 → 安装未知来源应用 → 选「浏览器」允许；再关掉「纯净模式」，回到安装页点「继续安装」。</p></div>
+            <div class="rom"><h4>vivo / iQOO</h4><p>设置 → 安全 → 安装未知应用 → 允许浏览器；或在 i管家 → 应用管理 → 权限管理里允许安装未知应用，然后点「继续安装」。</p></div>
+            <div class="rom"><h4>小米 / 红米</h4><p>设置 → 隐私保护 → 特殊权限 → 安装未知应用 → 允许浏览器；同时关闭「纯净模式」，回到安装页点「继续安装」。</p></div>
+            <div class="rom"><h4>华为 / 荣耀</h4><p>设置 → 安全和隐私 → 更多安全设置 → 安装未知来源应用 → 选浏览器允许，然后点「继续安装」。</p></div>
+          </div>
+          <p>装好后浏览器下载的这个 APK 可以手动删掉；App 内更新下载的新包，安装完成后会自动删除。</p>
+        </details>
+        <!-- 扫码在手机打开本下载页 -->
         <div class="dl-qrcode">
           <div id="dl-qr-img" class="dl-qr-img"></div>
           <div class="dl-qr-text">
@@ -235,7 +258,7 @@
     <div class="wrap">
       <h2>常见问题</h2>
       <p class="sub">安装和使用中最常被问到的几件事。</p>
-      <details open><summary>下载安装包后无法安装？</summary><p>请确认系统为 Android 5.0 以上；安装时如提示「未知来源」，在系统设置中允许当前浏览器或文件管理器安装应用即可。覆盖安装不会丢失收藏数据。</p></details>
+      <details open><summary>下载安装包后无法安装？</summary><p>请确认系统为 Android 5.0 以上；出现「涉及敏感权限 / 开发者身份未验证」时直接点绿色的「继续安装」即可，这是侧载正常提示。仍被拦截时，看下载卡片里的「点继续安装没反应？」分机型步骤，允许浏览器安装未知应用或关闭纯净模式。覆盖安装不会丢失收藏数据。</p></details>
       <details><summary>安装完能删除安装包吗？</summary><p>可以。安装成功后，安装包（APK）就不会再被用到，可在「文件管理 → 下载」里手动删除，不影响 App 使用，还能省出存储空间。系统不会自动删除，需要你手动删一下。</p></details>
       <details><summary>App 是免费的吗？</summary><p>是的，免费下载、免费使用。</p></details>
       <details><summary>复制淘口令为什么没反应？</summary><p>请确保复制的是完整的淘口令或淘宝商品链接，然后打开好物安利稍等 1~2 秒，识别卡片会自动弹出。若首次使用，请在系统设置中允许 App 读取剪贴板。</p></details>
