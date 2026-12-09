@@ -2,17 +2,17 @@
 
 window.APP_DOWNLOAD = {
 
-  version: '1.0.24',
+  version: '1.0.25',
 
-  date: '2026-12-09',
+  date: '2026-12-10',
 
   size: '58.1 MB',
 
-  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.24.apk',
+  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.25.apk',
 
-  sha256: 'a7eeee093a78fac31be44e870029de0b3eae4ca0d26ce9fc1036010dad1ef480',
+  sha256: '9f0e8100913958c9c90431f2af1b21e9cbfa834cb91b58567b10604b06af8d6d',
 
-  changelog: '1. 新增 QQ 群链接识别：复制群链接弹群卡片，一键唤起 QQ 加群\n2. 修复 iOS 淘宝券链跳浏览器问题，可直接唤起淘宝 App\n3. 京东/拼多多剪贴板识别与商品卡唤端\n4. 新增通知权限软引导弹窗'
+  changelog: '1. 新增运营活动弹窗：进首页弹红包大图，活动跟随官方配置自动上下线\n2. 悬浮红包支持拖动，位置可自由摆放并记住\n3. 安装包完成后自动删除，节省手机空间\n4. 优化 AI 助手与红包入口布局'
 
 };
 
@@ -22,17 +22,17 @@ window.APP_DOWNLOAD = {
 
 window.APP_DOWNLOAD_IOS = {
 
-  version: '1.0.24',
+  version: '1.0.25',
 
-  date: '2026-12-09',
+  date: '2026-12-10',
 
   size: '21.3 MB',
 
-  ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.24_trollstore.ipa',
+  ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.25_trollstore.ipa',
 
-  sha256: 'afd23c755e026294decf3bf5a67467a26eeec9131c75b745cf496703238f0407',
+  sha256: 'fe33ac2b6812d84e8fbb92c0a8e9a9a7cc7f326760cd45d88a6183274e735c1c',
 
-  changelog: '1. 新增 QQ 群链接识别：复制群链接弹群卡片，一键唤起 QQ 加群\n2. 修复 iOS 淘宝券链跳浏览器问题，可直接唤起淘宝 App\n3. 京东/拼多多剪贴板识别与商品卡唤端\n4. 新增通知权限软引导弹窗'
+  changelog: '1. 新增运营活动弹窗：进首页弹红包大图，活动跟随官方配置自动上下线\n2. 悬浮红包支持拖动，位置可自由摆放并记住\n3. 安装包完成后自动删除，节省手机空间\n4. 优化 AI 助手与红包入口布局'
 
 };
 
@@ -42,17 +42,17 @@ window.APP_DOWNLOAD_IOS = {
 
 window.APP_DOWNLOAD_HARMONY = {
 
-  version: '1.0.24',
+  version: '1.0.25',
 
-  date: '2026-12-09',
+  date: '2026-12-10',
 
   size: '20.9 MB',
 
-  hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.24_harmony.hap',
+  hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.25_harmony.hap',
 
-  sha256: '5c2afcd8e7c1c5388a6c3bba9bd426bed94c5996bce2c4228d9df278a73b1819',
+  sha256: '86c0644ccb014669c3631ec0b200744c9d61e840b69e6e54fbdb9710d2f3771f',
 
-  changelog: '1. 新增 QQ 群链接识别：复制群链接弹群卡片，一键唤起 QQ 加群\n2. 修复 iOS 淘宝券链跳浏览器问题，可直接唤起淘宝 App\n3. 京东/拼多多剪贴板识别与商品卡唤端\n4. 新增通知权限软引导弹窗'
+  changelog: '1. 新增运营活动弹窗：进首页弹红包大图，活动跟随官方配置自动上下线\n2. 悬浮红包支持拖动，位置可自由摆放并记住\n3. 安装包完成后自动删除，节省手机空间\n4. 优化 AI 助手与红包入口布局'
 
 };
 
