@@ -2,17 +2,17 @@
 
 window.APP_DOWNLOAD = {
 
-  version: '1.0.25',
+  version: '1.0.26',
 
-  date: '2026-12-10',
+  date: '2026-12-11',
 
-  size: '58.4 MB',
+  size: '54.2 MB',
 
-  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.25.apk',
+  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.26.apk',
 
-  sha256: '8be6dd6237e982c977a6f2d0d43f84e2da0a2156787a96a55f2f8da7ebc00c07',
+  sha256: 'fcab0b47f27177d95600d298418956dabd7b4c6ceeadecd56d5d50e2054e271c',
 
-  changelog: '1. 全局深色统一：首页/分类/频道/详情/收藏/启动图全面适配深色\n2. 拟态玻璃：底部导航/金刚区/工具卡/线报卡/搜索页半透明玻璃质感\n3. 新图标：牛居中、去除马头与数字水印\n4. 修复浅色模式底部黑色手势条，图标拟态更精致'
+  changelog: '1. 启动体验优化：去除启动白卡片与冗余加载页，开屏更清爽\n2. 安装包瘦身：图片 WebP 化 + 代码压缩，体积减少约 4MB\n3. 修复详情页点击「顶部」不回弹的问题\n4. 大额券 banner 恢复原图，去掉「我的」页多余箭头'
 
 };
 
@@ -22,17 +22,17 @@ window.APP_DOWNLOAD = {
 
 window.APP_DOWNLOAD_IOS = {
 
-  version: '1.0.25',
+  version: '1.0.26',
 
-  date: '2026-12-10',
+  date: '2026-12-11',
 
-  size: '21.3 MB',
+  size: '17.4 MB',
 
-  ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.25_trollstore.ipa',
+  ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.26_trollstore.ipa',
 
-  sha256: 'b99633c9cc1d31d7f6166fca65ba2d150cd9612c89fbd8496600a2fba704fbb7',
+  sha256: 'ea7dbaae6a5b71616433b05a335fb5bcbf7e9fbca57eb2336578d1f157cc1356',
 
-  changelog: '1. 全局深色统一：首页/分类/频道/详情/收藏/启动图全面适配深色\n2. 拟态玻璃：底部导航/金刚区/工具卡/线报卡/搜索页半透明玻璃质感\n3. 新图标：牛居中、去除马头与数字水印\n4. 修复浅色模式底部黑色手势条，图标拟态更精致'
+  changelog: '1. 启动体验优化：去除启动白卡片与冗余加载页，开屏更清爽\n2. 安装包瘦身：图片 WebP 化 + 代码压缩，体积减少约 4MB\n3. 修复详情页点击「顶部」不回弹的问题\n4. 大额券 banner 恢复原图，去掉「我的」页多余箭头'
 
 };
 
@@ -42,17 +42,17 @@ window.APP_DOWNLOAD_IOS = {
 
 window.APP_DOWNLOAD_HARMONY = {
 
-  version: '1.0.25',
+  version: '1.0.26',
 
-  date: '2026-12-10',
+  date: '2026-12-11',
 
-  size: '20.9 MB',
+  size: '17.7 MB',
 
-  hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.25_harmony.hap',
+  hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.26_harmony.hap',
 
-  sha256: 'b497809d9575a54479d2455a73481baaffb93f8862e1ff384e78ce7abf7079ce',
+  sha256: '418ed08ad1c20f511092485ceed30d707d0e614d2538cb07b3c1c62ec8ec02c4',
 
-  changelog: '1. 全局深色统一：首页/分类/频道/详情/收藏/启动图全面适配深色\n2. 拟态玻璃：底部导航/金刚区/工具卡/线报卡/搜索页半透明玻璃质感\n3. 新图标：牛居中、去除马头与数字水印\n4. 修复浅色模式底部黑色手势条，图标拟态更精致'
+  changelog: '1. 启动体验优化：去除启动白卡片与冗余加载页，开屏更清爽\n2. 安装包瘦身：图片 WebP 化 + 代码压缩，体积减少约 4MB\n3. 修复详情页点击「顶部」不回弹的问题\n4. 大额券 banner 恢复原图，去掉「我的」页多余箭头'
 
 };
 
