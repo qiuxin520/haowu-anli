@@ -212,3 +212,32 @@ window.APP_DOWNLOAD_HARMONY = {
 
 })();
 
+
+/* DOWNLOAD_STAT_PING_V1 下载次数统计：像素 img 打点，跨域不受 CORS 限制，不阻塞直链下载 */
+(function () {
+  var STAT = 'https://520596.xyz/api/app-release/stat';
+  function ping(platform) {
+    try {
+      var img = new Image();
+      img.referrerPolicy = 'no-referrer';
+      img.src = STAT + '?platform=' + encodeURIComponent(platform) + '&t=' + Date.now();
+    } catch (e) {}
+  }
+  function bind(sel, platform) {
+    document.querySelectorAll(sel).forEach(function (a) {
+      if (a.__statBound) return;
+      a.__statBound = true;
+      a.addEventListener('click', function () { ping(platform); });
+    });
+  }
+  function applyStat() {
+    bind('a[data-dl]', 'android');
+    bind('a[data-dl-ios]', 'ios');
+    bind('a[data-dl-harmony]', 'harmony');
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', applyStat);
+  } else {
+    applyStat();
+  }
+})();
