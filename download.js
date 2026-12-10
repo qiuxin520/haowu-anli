@@ -50,7 +50,7 @@ window.APP_DOWNLOAD_HARMONY = {
 
   hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.25_harmony.hap',
 
-  sha256: '86c0644ccb014669c3631ec0b200744c9d61e840b69e6e54fbdb9710d2f3771f',
+  sha256: 'b497809d9575a54479d2455a73481baaffb93f8862e1ff384e78ce7abf7079ce',
 
   changelog: '1. 全局深色统一：首页/分类/频道/详情/收藏/启动图全面适配深色\n2. 拟态玻璃：底部导航/金刚区/工具卡/线报卡/搜索页半透明玻璃质感\n3. 新图标：牛居中、去除马头与数字水印\n4. 修复浅色模式底部黑色手势条，图标拟态更精致'
 
