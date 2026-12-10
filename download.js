@@ -30,7 +30,7 @@ window.APP_DOWNLOAD_IOS = {
 
   ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.25_trollstore.ipa',
 
-  sha256: 'fe33ac2b6812d84e8fbb92c0a8e9a9a7cc7f326760cd45d88a6183274e735c1c',
+  sha256: 'b99633c9cc1d31d7f6166fca65ba2d150cd9612c89fbd8496600a2fba704fbb7',
 
   changelog: '1. 全局深色统一：首页/分类/频道/详情/收藏/启动图全面适配深色\n2. 拟态玻璃：底部导航/金刚区/工具卡/线报卡/搜索页半透明玻璃质感\n3. 新图标：牛居中、去除马头与数字水印\n4. 修复浅色模式底部黑色手势条，图标拟态更精致'
 
