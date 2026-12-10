@@ -2,17 +2,17 @@
 
 window.APP_DOWNLOAD = {
 
-  version: '1.0.26',
+  version: '1.0.27',
 
   date: '2026-12-11',
 
-  size: '54.2 MB',
+  size: '54.3 MB',
 
-  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.26.apk',
+  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.27.apk',
 
-  sha256: 'fcab0b47f27177d95600d298418956dabd7b4c6ceeadecd56d5d50e2054e271c',
+  sha256: '79d43221bf8d2e6d09217059b49f018bd6ae6256367298483ef8dce32bf68efc',
 
-  changelog: '1. 启动体验优化：去除启动白卡片与冗余加载页，开屏更清爽\n2. 安装包瘦身：图片 WebP 化 + 代码压缩，体积减少约 4MB\n3. 修复详情页点击「顶部」不回弹的问题\n4. 大额券 banner 恢复原图，去掉「我的」页多余箭头'
+  changelog: '1. 新增原生设备ID统计,用户数按设备去重(卸载重装不重复)\n2. 后台新增「用户统计」看板:累计/今日/活跃设备与平台版本分布\n3. 沿用启动优化与安装包瘦身,开屏更清爽、体积更小\n4. 修复详情页回顶,保留大额券原图与「我的」页简洁布局'
 
 };
 
@@ -22,17 +22,17 @@ window.APP_DOWNLOAD = {
 
 window.APP_DOWNLOAD_IOS = {
 
-  version: '1.0.26',
+  version: '1.0.27',
 
   date: '2026-12-11',
 
   size: '17.4 MB',
 
-  ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.26_trollstore.ipa',
+  ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.27_trollstore.ipa',
 
-  sha256: 'ea7dbaae6a5b71616433b05a335fb5bcbf7e9fbca57eb2336578d1f157cc1356',
+  sha256: '7657f0b63a1ab79d616999e4619af02183821f1c3ec45d58e2c5576bd871507f',
 
-  changelog: '1. 启动体验优化：去除启动白卡片与冗余加载页，开屏更清爽\n2. 安装包瘦身：图片 WebP 化 + 代码压缩，体积减少约 4MB\n3. 修复详情页点击「顶部」不回弹的问题\n4. 大额券 banner 恢复原图，去掉「我的」页多余箭头'
+  changelog: '1. 新增原生设备ID统计,用户数按设备去重(卸载重装不重复)\n2. 后台新增「用户统计」看板:累计/今日/活跃设备与平台版本分布\n3. 沿用启动优化与安装包瘦身,开屏更清爽、体积更小\n4. 修复详情页回顶,保留大额券原图与「我的」页简洁布局'
 
 };
 
@@ -42,17 +42,17 @@ window.APP_DOWNLOAD_IOS = {
 
 window.APP_DOWNLOAD_HARMONY = {
 
-  version: '1.0.26',
+  version: '1.0.27',
 
   date: '2026-12-11',
 
   size: '17.7 MB',
 
-  hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.26_harmony.hap',
+  hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.27_harmony.hap',
 
-  sha256: '418ed08ad1c20f511092485ceed30d707d0e614d2538cb07b3c1c62ec8ec02c4',
+  sha256: '19bab1e3a5f92aec1b88a6d0d2deb1d2d99a436bd2917b874edb29ce4f2846b3',
 
-  changelog: '1. 启动体验优化：去除启动白卡片与冗余加载页，开屏更清爽\n2. 安装包瘦身：图片 WebP 化 + 代码压缩，体积减少约 4MB\n3. 修复详情页点击「顶部」不回弹的问题\n4. 大额券 banner 恢复原图，去掉「我的」页多余箭头'
+  changelog: '1. 新增原生设备ID统计,用户数按设备去重(卸载重装不重复)\n2. 后台新增「用户统计」看板:累计/今日/活跃设备与平台版本分布\n3. 沿用启动优化与安装包瘦身,开屏更清爽、体积更小\n4. 修复详情页回顶,保留大额券原图与「我的」页简洁布局'
 
 };
 
