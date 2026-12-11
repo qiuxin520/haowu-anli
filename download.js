@@ -2,17 +2,17 @@
 
 window.APP_DOWNLOAD = {
 
-  version: '1.0.27',
+  version: '1.0.28',
 
   date: '2026-12-11',
 
   size: '54.3 MB',
 
-  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.27.apk',
+  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.28.apk',
 
-  sha256: '79d43221bf8d2e6d09217059b49f018bd6ae6256367298483ef8dce32bf68efc',
+  sha256: '3d69b70989915f38977ccb75b68061dc15d7def7ca46f4d83ba74b836b7cc2d8',
 
-  changelog: '1. 新增原生设备ID统计,用户数按设备去重(卸载重装不重复)\n2. 后台新增「用户统计」看板:累计/今日/活跃设备与平台版本分布\n3. 沿用启动优化与安装包瘦身,开屏更清爽、体积更小\n4. 修复详情页回顶,保留大额券原图与「我的」页简洁布局'
+  changelog: '1. 安全加固:更换 Android 签名证书,降低恶意替换风险\n2. 用户统计按原生设备ID去重,安装/使用人数更准确\n3. 沿用启动优化与安装包瘦身,开屏更清爽、体积更小\n4. 修复详情页回顶与「我的」页布局细节'
 
 };
 
@@ -22,17 +22,17 @@ window.APP_DOWNLOAD = {
 
 window.APP_DOWNLOAD_IOS = {
 
-  version: '1.0.27',
+  version: '1.0.28',
 
   date: '2026-12-11',
 
-  size: '17.4 MB',
+  size: '17.3 MB',
 
-  ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.27_trollstore.ipa',
+  ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.28_trollstore.ipa',
 
-  sha256: '7657f0b63a1ab79d616999e4619af02183821f1c3ec45d58e2c5576bd871507f',
+  sha256: '90861edee836ecd9f73abef5b82773b65feeda0804f132964115f78685f30666',
 
-  changelog: '1. 新增原生设备ID统计,用户数按设备去重(卸载重装不重复)\n2. 后台新增「用户统计」看板:累计/今日/活跃设备与平台版本分布\n3. 沿用启动优化与安装包瘦身,开屏更清爽、体积更小\n4. 修复详情页回顶,保留大额券原图与「我的」页简洁布局'
+  changelog: '1. 安全加固:更换 Android 签名证书,降低恶意替换风险\n2. 用户统计按原生设备ID去重,安装/使用人数更准确\n3. 沿用启动优化与安装包瘦身,开屏更清爽、体积更小\n4. 修复详情页回顶与「我的」页布局细节'
 
 };
 
@@ -42,17 +42,17 @@ window.APP_DOWNLOAD_IOS = {
 
 window.APP_DOWNLOAD_HARMONY = {
 
-  version: '1.0.27',
+  version: '1.0.28',
 
   date: '2026-12-11',
 
   size: '17.7 MB',
 
-  hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.27_harmony.hap',
+  hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.28_harmony.hap',
 
-  sha256: '19bab1e3a5f92aec1b88a6d0d2deb1d2d99a436bd2917b874edb29ce4f2846b3',
+  sha256: '7662ec99b6291b2bcfd4072f2067a3b940870b60e4ac45f6b1157d40876c6a25',
 
-  changelog: '1. 新增原生设备ID统计,用户数按设备去重(卸载重装不重复)\n2. 后台新增「用户统计」看板:累计/今日/活跃设备与平台版本分布\n3. 沿用启动优化与安装包瘦身,开屏更清爽、体积更小\n4. 修复详情页回顶,保留大额券原图与「我的」页简洁布局'
+  changelog: '1. 安全加固:更换 Android 签名证书,降低恶意替换风险\n2. 用户统计按原生设备ID去重,安装/使用人数更准确\n3. 沿用启动优化与安装包瘦身,开屏更清爽、体积更小\n4. 修复详情页回顶与「我的」页布局细节'
 
 };
 
