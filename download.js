@@ -2,17 +2,17 @@
 
 window.APP_DOWNLOAD = {
 
-  version: '1.0.28',
+  version: '1.0.29',
 
-  date: '2026-12-11',
+  date: '2026-12-15',
 
-  size: '54.3 MB',
+  size: '52.7 MB',
 
-  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.28.apk',
+  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.29.apk',
 
-  sha256: '3d69b70989915f38977ccb75b68061dc15d7def7ca46f4d83ba74b836b7cc2d8',
+  sha256: '07e0425ae422988cbd2a35b52e28dc05a6e841ae3c1bd0261bf562d13ffa0029',
 
-  changelog: '1. 安全加固:更换 Android 签名证书,降低恶意替换风险\n2. 用户统计按原生设备ID去重,安装/使用人数更准确\n3. 沿用启动优化与安装包瘦身,开屏更清爽、体积更小\n4. 修复详情页回顶与「我的」页布局细节'
+  changelog: '1. 安装包瘦身:图片资源WebP化,体积进一步减小,下载更快\n2. 大额券热卖清单启动预热,进入即秒显,不再等骨架屏\n3. 恢复淘宝「返回好物安利」小把手(百川安全图已更新)\n4. 搜索图标显示修复与启动体验优化'
 
 };
 
@@ -22,17 +22,17 @@ window.APP_DOWNLOAD = {
 
 window.APP_DOWNLOAD_IOS = {
 
-  version: '1.0.28',
+  version: '1.0.29',
 
-  date: '2026-12-11',
+  date: '2026-12-15',
 
-  size: '17.3 MB',
+  size: '15.0 MB',
 
-  ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.28_trollstore.ipa',
+  ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.29_trollstore.ipa',
 
-  sha256: '90861edee836ecd9f73abef5b82773b65feeda0804f132964115f78685f30666',
+  sha256: '709034b800eb7f02ce5fe79a881e89561d226833a0ef5fbb8883838519c6835a',
 
-  changelog: '1. 安全加固:更换 Android 签名证书,降低恶意替换风险\n2. 用户统计按原生设备ID去重,安装/使用人数更准确\n3. 沿用启动优化与安装包瘦身,开屏更清爽、体积更小\n4. 修复详情页回顶与「我的」页布局细节'
+  changelog: '1. 安装包瘦身:图片资源WebP化,体积进一步减小,下载更快\n2. 大额券热卖清单启动预热,进入即秒显,不再等骨架屏\n3. 恢复淘宝「返回好物安利」小把手(百川安全图已更新)\n4. 搜索图标显示修复与启动体验优化'
 
 };
 
@@ -42,17 +42,17 @@ window.APP_DOWNLOAD_IOS = {
 
 window.APP_DOWNLOAD_HARMONY = {
 
-  version: '1.0.28',
+  version: '1.0.29',
 
-  date: '2026-12-11',
+  date: '2026-12-15',
 
-  size: '17.7 MB',
+  size: '15.5 MB',
 
-  hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.28_harmony.hap',
+  hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.29_harmony.hap',
 
-  sha256: '7662ec99b6291b2bcfd4072f2067a3b940870b60e4ac45f6b1157d40876c6a25',
+  sha256: 'd7ec92b780f79a6ed1dbac1e255481d4288d11a36073bee8d1f5dfc8cb88c4f3',
 
-  changelog: '1. 安全加固:更换 Android 签名证书,降低恶意替换风险\n2. 用户统计按原生设备ID去重,安装/使用人数更准确\n3. 沿用启动优化与安装包瘦身,开屏更清爽、体积更小\n4. 修复详情页回顶与「我的」页布局细节'
+  changelog: '1. 安装包瘦身:图片资源WebP化,体积进一步减小,下载更快\n2. 大额券热卖清单启动预热,进入即秒显,不再等骨架屏\n3. 恢复淘宝「返回好物安利」小把手(百川安全图已更新)\n4. 搜索图标显示修复与启动体验优化'
 
 };
 
