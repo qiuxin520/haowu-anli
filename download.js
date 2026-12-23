@@ -2,17 +2,17 @@
 
 window.APP_DOWNLOAD = {
 
-  version: '1.0.29',
+  version: '1.0.30',
 
-  date: '2026-12-15',
+  date: '2026-12-24',
 
   size: '52.7 MB',
 
-  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.29.apk',
+  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.30.apk',
 
-  sha256: '07e0425ae422988cbd2a35b52e28dc05a6e841ae3c1bd0261bf562d13ffa0029',
+  sha256: '3463e96a161c0990a1c4e7ce5890fe96ee60a1741df32ff9b713ecbb3b209caf',
 
-  changelog: '1. 安装包瘦身:图片资源WebP化,体积进一步减小,下载更快\n2. 大额券热卖清单启动预热,进入即秒显,不再等骨架屏\n3. 恢复淘宝「返回好物安利」小把手(百川安全图已更新)\n4. 搜索图标显示修复与启动体验优化'
+  changelog: '1. 修复安卓设备标识重复生成,更新提示与设备统计更准确\n2. 冷启动优化:启动阶段不再阻塞,打开 APP 更快\n3. 图片按显示宽度解码,列表滑动更省流量;选品加载超时优化\n4. 搜索与本地生活接口加速,进入更快'
 
 };
 
@@ -22,17 +22,17 @@ window.APP_DOWNLOAD = {
 
 window.APP_DOWNLOAD_IOS = {
 
-  version: '1.0.29',
+  version: '1.0.30',
 
-  date: '2026-12-15',
+  date: '2026-12-24',
 
   size: '15.0 MB',
 
-  ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.29_trollstore.ipa',
+  ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.30_trollstore.ipa',
 
-  sha256: '709034b800eb7f02ce5fe79a881e89561d226833a0ef5fbb8883838519c6835a',
+  sha256: 'f78e8e04dfce21492bdd332d1e03f7a84b95770db03d87f0dca417905f7e5c8f',
 
-  changelog: '1. 安装包瘦身:图片资源WebP化,体积进一步减小,下载更快\n2. 大额券热卖清单启动预热,进入即秒显,不再等骨架屏\n3. 恢复淘宝「返回好物安利」小把手(百川安全图已更新)\n4. 搜索图标显示修复与启动体验优化'
+  changelog: '1. 修复安卓设备标识重复生成,更新提示与设备统计更准确\n2. 冷启动优化:启动阶段不再阻塞,打开 APP 更快\n3. 图片按显示宽度解码,列表滑动更省流量;选品加载超时优化\n4. 搜索与本地生活接口加速,进入更快'
 
 };
 
@@ -42,17 +42,17 @@ window.APP_DOWNLOAD_IOS = {
 
 window.APP_DOWNLOAD_HARMONY = {
 
-  version: '1.0.29',
+  version: '1.0.30',
 
-  date: '2026-12-15',
+  date: '2026-12-24',
 
   size: '15.5 MB',
 
-  hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.29_harmony.hap',
+  hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.30_harmony.hap',
 
-  sha256: 'd7ec92b780f79a6ed1dbac1e255481d4288d11a36073bee8d1f5dfc8cb88c4f3',
+  sha256: '9063a3f603041958da87aa352be4419176931edf6de454d7e8e1f461da2ea49a',
 
-  changelog: '1. 安装包瘦身:图片资源WebP化,体积进一步减小,下载更快\n2. 大额券热卖清单启动预热,进入即秒显,不再等骨架屏\n3. 恢复淘宝「返回好物安利」小把手(百川安全图已更新)\n4. 搜索图标显示修复与启动体验优化'
+  changelog: '1. 修复安卓设备标识重复生成,更新提示与设备统计更准确\n2. 冷启动优化:启动阶段不再阻塞,打开 APP 更快\n3. 图片按显示宽度解码,列表滑动更省流量;选品加载超时优化\n4. 搜索与本地生活接口加速,进入更快'
 
 };
 
