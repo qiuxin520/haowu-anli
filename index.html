@@ -78,6 +78,9 @@
   .dl-top{display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
   .dl-top .btn{min-width:190px}
   .dl-meta{color:var(--muted);font-size:14px;margin:6px 0 22px}
+  .dl-stats{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:-10px 0 22px;padding:10px 16px;background:#fff7f2;border:1px solid #ffe0cd;border-radius:12px;font-size:14px;color:var(--muted)}
+  .dl-stats b{color:#ff6a2b;font-size:19px;font-weight:800}
+  .dl-stats-sub{font-size:12.5px;color:#9a3412}
   table.kv{width:100%;border-collapse:collapse;font-size:14.5px}
   table.kv td{padding:11px 6px;border-bottom:1px dashed var(--line)}
   table.kv td:first-child{color:var(--muted);width:9em}
@@ -221,6 +224,7 @@
           <a class="btn btn-ghost" href="#changelog">本次更新了什么</a>
         </div>
         <p class="dl-meta" id="dl-meta">—</p>
+        <p class="dl-stats" id="dl-stats" style="display:none">累计下载 <b id="dl-count">0</b> 次<span class="dl-stats-sub" id="dl-count-detail"></span></p>
         <p class="fallback" id="dl-fallback">版本信息加载失败，请稍后刷新重试；也可以直接在 App 内检查更新。</p>
         <table class="kv">
           <tr><td>版本</td><td id="k-version">—</td></tr>
@@ -345,7 +349,23 @@
       .catch(function () { /* 接口不可用时保留静态配置 */ });
   }
 
-  loadStatic().then(mergeLive);
+  function loadStats() {
+    return fetch(bust('https://520596.xyz/api/app-release/stats'), { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('stats ' + r.status); return r.json(); })
+      .then(function (j) {
+        var d = j && j.data;
+        var box = document.getElementById('dl-stats');
+        if (!d || !box) return;
+        var fmt = function (n) { return Number(n || 0).toLocaleString('zh-CN'); };
+        document.getElementById('dl-count').textContent = fmt(d.total);
+        document.getElementById('dl-count-detail').textContent =
+          'Android ' + fmt(d.android) + ' · iOS ' + fmt(d.ios) + ' · 鸿蒙 ' + fmt(d.harmony);
+        box.style.display = 'flex';
+      })
+      .catch(function () { /* 统计接口不可用时隐藏,不影响下载 */ });
+  }
+
+  loadStatic().then(mergeLive).then(loadStats);
   // 二维码:本地 qrcode.js 渲染当前页面 URL,扫码在手机打开本页
   (function () {
     var box = document.getElementById('dl-qr-img');
