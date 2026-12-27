@@ -166,6 +166,18 @@ footer b{color:var(--ink)}
 .dl-panel .changelog{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:16px 20px;font-size:13px;color:#d6d6dc;white-space:pre-line;text-align:left;max-width:620px;margin:22px auto 0}
 .cl-card{background:#fff;border:1px solid #ededf1;border-radius:20px;padding:28px 30px}
 .cl-card h3{margin:0 0 12px;font-size:18px}
+/* iPhone 用 SideKite 签名安装 */
+.ios-hint{margin:14px 0 0;font-size:12.5px;color:var(--muted);text-align:center}
+.ios-hint a{color:var(--blue);font-weight:700;text-decoration:none}
+.ios-hint a:hover{text-decoration:underline}
+.ios-sign-card{position:relative;max-width:620px;margin:0 auto 22px;background:linear-gradient(135deg,rgba(36,100,232,.12),rgba(36,100,232,.04));border:1px solid rgba(87,144,255,.34);border-radius:16px;padding:16px 20px;display:flex;align-items:center;gap:14px;text-align:left;flex-wrap:wrap}
+.ios-sign-icon{width:44px;height:44px;border-radius:12px;background:#2464e8;color:#fff;display:grid;place-items:center;flex:none;box-shadow:0 8px 20px rgba(36,100,232,.28)}
+.ios-sign-text{flex:1;min-width:210px}
+.ios-sign-text b{display:block;font-size:14.5px;color:#fff}
+.ios-sign-text p{margin:5px 0 0;font-size:12.5px;color:#c7d6f5;line-height:1.65}
+.ios-sign-btn{display:inline-flex;align-items:center;gap:4px;padding:9px 16px;border-radius:999px;background:#2464e8;color:#fff;font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}
+.ios-sign-btn:hover{background:#1750c8}
+@media(max-width:640px){.ios-sign-card{padding:14px 16px}.ios-sign-btn{width:100%;justify-content:center}}
 .cl-box{background:var(--bg);border:1px solid #f0f0f2;border-radius:14px;padding:18px 22px;font-size:14px;color:#54545b;white-space:pre-line}
 @media(max-width:860px){.rom-list{grid-template-columns:1fr}}
 
@@ -220,6 +232,7 @@ footer b{color:var(--ink)}
           <span class="p-name">HarmonyOS</span>
         </a>
       </div>
+      <p class="ios-hint">iPhone 不支持巨魔商店？<a href="https://sidekite.zhosix.com/" target="_blank" rel="noopener">可用 SideKite 签名安装 IPA</a></p>
     </div>
 
     <!-- 产品大图 -->
@@ -309,6 +322,14 @@ footer b{color:var(--ink)}
           <a href="harmony.html">鸿蒙版</a>
           <a href="#changelog">本次更新了什么</a>
         </div>
+        <div class="ios-sign-card">
+          <span class="ios-sign-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 12.54c.02-2.16 1.76-3.2 1.84-3.25-1-1.47-2.56-1.67-3.12-1.69-1.32-.14-2.6.78-3.27.78-.67 0-1.71-.76-2.82-.74-1.45.02-2.79.84-3.53 2.14-1.51 2.62-.38 6.49 1.08 8.61.72 1.04 1.57 2.2 2.69 2.16 1.08-.04 1.49-.7 2.79-.7 1.3 0 1.67.7 2.81.68 1.16-.02 1.9-1.05 2.61-2.1.82-1.2 1.16-2.36 1.18-2.42-.03-.01-2.25-.87-2.26-3.47zM14.9 5.9c.6-.72 1-1.73.89-2.73-.86.04-1.9.57-2.52 1.29-.55.64-1.04 1.67-.91 2.65.96.07 1.94-.49 2.54-1.21z"/></svg></span>
+          <div class="ios-sign-text">
+            <b>iPhone 也能装：用 SideKite 签名安装 IPA</b>
+            <p>不支持巨魔商店的新系统（iOS / iPadOS 17 及以上）可用 SideKite，通过 Apple ID 或 P12 证书直接签名安装 IPA，无需越狱。</p>
+          </div>
+          <a class="ios-sign-btn" href="https://sidekite.zhosix.com/" target="_blank" rel="noopener">打开 SideKite 签名 →</a>
+        </div>
         <p class="dl-meta" id="dl-meta">—</p>
         <p class="dl-stats" id="dl-stats" style="display:none">累计下载 <b id="dl-count">0</b> 次<span class="dl-stats-sub" id="dl-count-detail"></span></p>
         <p class="fallback" id="dl-fallback">版本信息加载失败，请稍后刷新重试；也可以直接在 App 内检查更新。</p>
@@ -382,7 +403,7 @@ footer b{color:var(--ink)}
       <details><summary>复制淘口令为什么没反应？</summary><p>请确保复制的是完整的淘口令或淘宝商品链接，然后打开好物安利稍等 1~2 秒，识别卡片会自动弹出。若首次使用，请在系统设置中允许 App 读取剪贴板。</p></details>
       <details><summary>领券后跳转到哪里下单？</summary><p>点「优惠购买」会自动转成带券的领券链接并跳转淘宝/京东等对应平台完成下单，券已自动带入，无需手动领取。</p></details>
       <details><summary>怎么检查更新？</summary><p>打开 App 的「我的」页面，检测到新版本会提示下载；本页面也会始终提供最新版 APK。</p></details>
-      <details><summary>支持 iPhone 或鸿蒙吗？</summary><p>支持！iPhone 提供 iOS 巨魔版，通过 TrollStore 免签安装、永久使用：<a href="ios.html" style="color:var(--orange);font-weight:600">点此前往 iOS 巨魔版下载页</a>。鸿蒙 NEXT 用户提供正式签名 HAP：<a href="harmony.html" style="color:var(--orange);font-weight:600">点此前往鸿蒙版下载页</a>。</p></details>
+      <details><summary>支持 iPhone 或鸿蒙吗？</summary><p>支持！iPhone 提供 iOS 版 IPA，两种装法：已装 TrollStore（巨魔商店）可免签永久使用，见 <a href="ios.html" style="color:var(--orange);font-weight:600">iOS 巨魔版下载页</a>；不支持巨魔的新系统（iOS / iPadOS 17 及以上）可用 <a href="https://sidekite.zhosix.com/" target="_blank" rel="noopener" style="color:var(--blue);font-weight:600">SideKite 签名安装</a>（Apple ID 或 P12 证书）。鸿蒙 NEXT 用户提供正式签名 HAP：<a href="harmony.html" style="color:var(--orange);font-weight:600">点此前往鸿蒙版下载页</a>。</p></details>
       <details><summary>覆盖安装会丢数据吗？</summary><p>使用同一正式签名覆盖升级会保留登录态、收藏与已省金额；若从测试版切换到正式版，需先卸载测试版，本地数据会清空。</p></details>
     </div>
   </section>
