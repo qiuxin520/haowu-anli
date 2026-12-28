@@ -8,7 +8,7 @@ window.APP_DOWNLOAD = {
 
   size: '53.9 MB',
 
-  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.31',
+  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.31.apk',
 
   sha256: 'c0a389105b785de162bedbad4d403cb7ee2585d9931025ed97f8449fb8c73cbf',
 
