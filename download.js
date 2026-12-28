@@ -2,17 +2,17 @@
 
 window.APP_DOWNLOAD = {
 
-  version: '1.0.30',
+  version: '1.0.31',
 
-  date: '2026-12-24',
+  date: '2026-12-29',
 
-  size: '52.7 MB',
+  size: '53.9 MB',
 
-  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.30.apk',
+  apk: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.31',
 
-  sha256: '3463e96a161c0990a1c4e7ce5890fe96ee60a1741df32ff9b713ecbb3b209caf',
+  sha256: 'c0a389105b785de162bedbad4d403cb7ee2585d9931025ed97f8449fb8c73cbf',
 
-  changelog: '1. 修复安卓设备标识重复生成,更新提示与设备统计更准确\n2. 冷启动优化:启动阶段不再阻塞,打开 APP 更快\n3. 图片按显示宽度解码,列表滑动更省流量;选品加载超时优化\n4. 搜索与本地生活接口加速,进入更快'
+  changelog: '1. 活动专题改为原生页面打开，浏览与加载更顺畅\n2. 本地生活优化：定位更准确、点击响应更快、返回层级更自然\n3. 首页、专题与常用入口加入缓存预热，打开速度更快\n4. 优化弱网重试与超时处理，列表加载更稳定'
 
 };
 
@@ -22,17 +22,17 @@ window.APP_DOWNLOAD = {
 
 window.APP_DOWNLOAD_IOS = {
 
-  version: '1.0.30',
+  version: '1.0.31',
 
-  date: '2026-12-24',
+  date: '2026-12-29',
 
-  size: '15.0 MB',
+  size: '15.1 MB',
 
-  ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.30_trollstore.ipa',
+  ipa: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.31_trollstore.ipa',
 
-  sha256: 'f78e8e04dfce21492bdd332d1e03f7a84b95770db03d87f0dca417905f7e5c8f',
+  sha256: 'd55b1033b0b59ee68c34410543aee0128fb955b78029fb83f9c0292efc0973f5',
 
-  changelog: '1. 修复安卓设备标识重复生成,更新提示与设备统计更准确\n2. 冷启动优化:启动阶段不再阻塞,打开 APP 更快\n3. 图片按显示宽度解码,列表滑动更省流量;选品加载超时优化\n4. 搜索与本地生活接口加速,进入更快'
+  changelog: '1. 活动专题改为原生页面打开，浏览与加载更顺畅\n2. 本地生活优化：定位更准确、点击响应更快、返回层级更自然\n3. 首页、专题与常用入口加入缓存预热，打开速度更快\n4. 优化弱网重试与超时处理，列表加载更稳定'
 
 };
 
@@ -42,17 +42,17 @@ window.APP_DOWNLOAD_IOS = {
 
 window.APP_DOWNLOAD_HARMONY = {
 
-  version: '1.0.30',
+  version: '1.0.31',
 
-  date: '2026-12-24',
+  date: '2026-12-29',
 
   size: '15.5 MB',
 
-  hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.30_harmony.hap',
+  hap: 'https://qiuxin520.github.io/haowu-anli/dist/haowuanli_1.0.31_harmony.hap',
 
-  sha256: '9063a3f603041958da87aa352be4419176931edf6de454d7e8e1f461da2ea49a',
+  sha256: 'bba3b73596c0e54a5e4718647f03312b521d39b179ab4f35b449ae2374265235',
 
-  changelog: '1. 修复安卓设备标识重复生成,更新提示与设备统计更准确\n2. 冷启动优化:启动阶段不再阻塞,打开 APP 更快\n3. 图片按显示宽度解码,列表滑动更省流量;选品加载超时优化\n4. 搜索与本地生活接口加速,进入更快'
+  changelog: '1. 活动专题改为原生页面打开，浏览与加载更顺畅\n2. 本地生活优化：定位更准确、点击响应更快、返回层级更自然\n3. 首页、专题与常用入口加入缓存预热，打开速度更快\n4. 优化弱网重试与超时处理，列表加载更稳定'
 
 };
 
